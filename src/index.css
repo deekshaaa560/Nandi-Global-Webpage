@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", serif;
+  --font-sans: "Manrope", sans-serif;
+
+  --color-gold-primary: #f2ca50;
+  --color-gold-dark: #d4af37;
+  --color-obsidian: #0a0a0a;
+  --color-charcoal: #1a1a1a;
+  --color-champagne: #f5f5f0;
+}
+
+@layer base {
+  body {
+    @apply bg-obsidian text-champagne font-sans selection:bg-gold-dark/30 selection:text-white;
+  }
+
+  .text-gradient-gold {
+    @apply bg-linear-to-br from-gold-primary to-gold-dark bg-clip-text text-transparent;
+  }
+
+  .golden-rim {
+    border: 1px solid transparent;
+    background: linear-gradient(#1a1a1a, #1a1a1a) padding-box,
+                linear-gradient(to bottom right, #d4af37, #a6892f) border-box;
+  }
+}
+
+@layer utilities {
+  .tracking-widest-extra {
+    letter-spacing: 0.4em;
+  }
+}
