@@ -1,15 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-serif: "Noto Serif", serif;
-  --font-sans: "Manrope", sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
 
-  --color-gold-primary: #f2ca50;
-  --color-gold-dark: #d4af37;
-  --color-obsidian: #0a0a0a;
-  --color-charcoal: #1a1a1a;
-  --color-champagne: #f5f5f0;
+  --color-gold-primary: #D1B072;
+  --color-gold-dark: #8E7642;
+  --color-obsidian: #0D0D0D;
+  --color-charcoal: #141414;
+  --color-champagne: #EBEBE3;
 }
 
 @layer base {

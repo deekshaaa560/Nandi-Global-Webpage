@@ -1,6 +1,6 @@
 {
   "name": "Nandi Global",
-  "description": "Bespoke architectural and interior design solutions with timeless elegance.",
+  "description": "Premium HVAC Solutions & Climate Infrastructure for residential, commercial, and industrial spaces.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
